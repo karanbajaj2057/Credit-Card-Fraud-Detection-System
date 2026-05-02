@@ -1,2 +1,25 @@
-# Auto detect text files and perform LF normalization
+# Normalize line endings
 * text=auto
+
+# Python files
+*.py text diff=python
+
+# Jupyter Notebooks
+*.ipynb filter=nbstripout
+
+# CSV files
+*.csv text
+
+# Images
+*.png binary
+*.jpg binary
+
+# Model files (large files)
+*.pkl filter=lfs diff=lfs merge=lfs -text
+*.joblib filter=lfs diff=lfs merge=lfs -text
+
+# Parquet files
+*.parquet binary
+
+# Logs
+*.log text

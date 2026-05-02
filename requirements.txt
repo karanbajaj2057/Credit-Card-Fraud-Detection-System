@@ -1,0 +1,20 @@
+# Core Libraries
+pandas==2.2.2
+numpy==1.26.4
+
+# Visualization
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# Machine Learning
+scikit-learn==1.4.2
+
+# Imbalanced Data Handling
+imbalanced-learn==0.12.3
+
+# Model Saving
+joblib==1.4.2
+
+# Notebook (optional but recommended)
+jupyter==1.0.0
+notebook==7.2.0
